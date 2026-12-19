@@ -1,0 +1,35 @@
+PASS DB01: SQLite migration and 3 seed rules; second initialization preserves rows
+PASS DB02: Create, read, trim, update and reopen SQLite context
+PASS DB03: Case-insensitive duplicate rejected; different trigger accepted
+PASS DB04: Delete persisted; repeated delete safe
+PASS VAL01: 7 invalid rules rejected before writing
+PASS DB05: Read-only DB rejects save with editor message; initialization failure handled
+PASS DB06: PRAGMA integrity_check=ok; database in isolated writable data directory
+PASS PATH01: SQLite connection string escapes semicolon in configured directory
+PASS T01-CSV: CSV headers, 4 rows, Int32 type
+PASS T01-XLSX: XLSX first sheet: 2 columns, 2 rows
+PASS T01-SIZE: Exactly 524288000 bytes accepted by size validator; not full-file import
+PASS T02: JSON, 501 MiB and nonexistent file rejected
+PASS T03-MEAN: 0 replaced by 5,333333333333333; all 4 rows retained
+PASS T03-MEDIAN: Median without zero = 4
+PASS T03-DELETE: Null row deleted, not counted as validation error
+PASS T03-INT32: Int32 mean keeps all rows
+PASS T04: 35/100 invalid including 10 malformed rows: accepted; 65 output rows; error log exists
+PASS T05: 36/100 rejected, partial file removed, previous result unchanged
+PASS EMPTY: Header-only data and duplicate headers rejected
+PASS T06: 5 folds, 20 rows each; binary values imply A=12/B=8, mean 1.4, variance 0.24
+PASS T06-NEG: Insufficient class count rejected
+PASS T07-QUEUE: File write to callback 363 ms (includes OS notification; single event scenario)
+PASS T08: Changed required schema rejected before output
+PASS CANCEL: Pre-cancelled processing produces no result
+PASS T10-CSV: Exported CSV equals successful result byte-for-byte
+PASS UI01: Real WPF window shown; source inspected; pipeline bound to 12 histogram bars; rendered screenshot saved
+PASS SEARCH: Search by mixed-case column, operation, no-result and reset checked in WPF collection view
+PASS T11: Before processing export disabled and no CSV created
+PASS UI-EDITOR: Editor ICommand exposes required-field validation message
+PASS T07-LOCK: Locked file shows waiting status; unlocked after 500 ms; retry succeeds after 2101 ms
+PASS T08-UI: Schema failure preserves successful summary and export state
+PASS SOURCE: CSV export over source rejected; source unchanged
+PASS N04: 100 MiB CSV structure to bound VM: 90 ms (not human input-to-paint measurement)
+PASS N01: 100000 rows through pipeline and WPF layout: 1227 ms; monitor end-to-end not measured
+PASS TEMP-CLOSE: Current working result removed on close

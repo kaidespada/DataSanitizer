@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Document structure, local links, test count, published log and screenshot signatures; not acceptance of all requirements",
+  "documents": [
+    "README.md",
+    "Known-issues.md",
+    "Acceptance-matrix.md",
+    "ЛР8_DataSanitizer_ПОВХ.md",
+    "Evidence/README.md"
+  ],
+  "integration_tests": 35,
+  "integration_pass": 35,
+  "report_sections": 12,
+  "screenshot_placeholders": 3,
+  "known_nonconformities": [
+    "K01 ScottPlot",
+    "K02 startup cleanup"
+  ],
+  "published_png_export": "NOT RUN"
+}

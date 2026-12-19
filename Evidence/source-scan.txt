@@ -1,0 +1,18 @@
+DataSanitizer/App.xaml:1:﻿<Application x:Class="DataSanitizer.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+DataSanitizer/App.xaml:2:        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" StartupUri="MainWindow.xaml">
+DataSanitizer/Data/DbContextFactory.cs:16:            .UseSqlite(new Microsoft.Data.Sqlite.SqliteConnectionStringBuilder { DataSource = DatabasePath }.ToString()).Options;
+DataSanitizer/MainWindow.xaml:1:<Window x:Class="DataSanitizer.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+DataSanitizer/MainWindow.xaml:2:        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+DataSanitizer/RuleWindow.xaml:1:<Window x:Class="DataSanitizer.RuleWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+DataSanitizer/RuleWindow.xaml:2:        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+DataSanitizer/Services/FileMonitorService.cs:10:    private CancellationTokenSource? delay;
+DataSanitizer/Services/FileMonitorService.cs:29:        var current = delay = new CancellationTokenSource();
+DataSanitizer/Services/FileMonitorService.cs:30:        _ = ScheduleAsync(current.Token);
+DataSanitizer/Services/FileMonitorService.cs:32:    private async Task ScheduleAsync(CancellationToken token)
+DataSanitizer/Services/ProcessingService.cs:54:        string[]? expectedHeaders, CancellationToken token = default) =>
+DataSanitizer/Services/ProcessingService.cs:58:        string[]? expectedHeaders, CancellationToken token)
+DataSanitizer/ViewModels/MainViewModel.cs:23:    private CancellationTokenSource? activeRun;
+DataSanitizer/ViewModels/MainViewModel.cs:237:            activeRun = new CancellationTokenSource();
+DataSanitizer/ViewModels/MainViewModel.cs:245:            var result = await processing.RunAsync(SourcePath, Rules.ToList(), expectedHeaders, activeRun?.Token ?? default);
+DataSanitizer/ViewModels/MainViewModel.cs:266:            try { await Task.Delay(2000, activeRun?.Token ?? default); }
+DataSanitizer/ViewModels/MainViewModel.cs:284:        var result = await processing.RunAsync(SourcePath, Rules.ToList(), expectedHeaders, activeRun?.Token ?? default);

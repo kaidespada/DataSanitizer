@@ -1,0 +1,212 @@
+[
+  {
+    "id": "DB01",
+    "status": "PASS",
+    "milliseconds": 879.1755,
+    "detail": "SQLite migration and 3 seed rules; second initialization preserves rows"
+  },
+  {
+    "id": "DB02",
+    "status": "PASS",
+    "milliseconds": 166.0314,
+    "detail": "Create, read, trim, update and reopen SQLite context"
+  },
+  {
+    "id": "DB03",
+    "status": "PASS",
+    "milliseconds": 34.8992,
+    "detail": "Case-insensitive duplicate rejected; different trigger accepted"
+  },
+  {
+    "id": "DB04",
+    "status": "PASS",
+    "milliseconds": 10.8207,
+    "detail": "Delete persisted; repeated delete safe"
+  },
+  {
+    "id": "VAL01",
+    "status": "PASS",
+    "milliseconds": 1.3574,
+    "detail": "7 invalid rules rejected before writing"
+  },
+  {
+    "id": "DB05",
+    "status": "PASS",
+    "milliseconds": 48.824,
+    "detail": "Read-only DB rejects save with editor message; initialization failure handled"
+  },
+  {
+    "id": "DB06",
+    "status": "PASS",
+    "milliseconds": 7.6224,
+    "detail": "PRAGMA integrity_check=ok; database in isolated writable data directory"
+  },
+  {
+    "id": "PATH01",
+    "status": "PASS",
+    "milliseconds": 18.4828,
+    "detail": "SQLite connection string escapes semicolon in configured directory"
+  },
+  {
+    "id": "T01-CSV",
+    "status": "PASS",
+    "milliseconds": 33.4119,
+    "detail": "CSV headers, 4 rows, Int32 type"
+  },
+  {
+    "id": "T01-XLSX",
+    "status": "PASS",
+    "milliseconds": 79.7616,
+    "detail": "XLSX first sheet: 2 columns, 2 rows"
+  },
+  {
+    "id": "T01-SIZE",
+    "status": "PASS",
+    "milliseconds": 0.4986,
+    "detail": "Exactly 524288000 bytes accepted by size validator; not full-file import"
+  },
+  {
+    "id": "T02",
+    "status": "PASS",
+    "milliseconds": 7.1311,
+    "detail": "JSON, 501 MiB and nonexistent file rejected"
+  },
+  {
+    "id": "T03-MEAN",
+    "status": "PASS",
+    "milliseconds": 18.2174,
+    "detail": "0 replaced by 5,333333333333333; all 4 rows retained"
+  },
+  {
+    "id": "T03-MEDIAN",
+    "status": "PASS",
+    "milliseconds": 5.1454,
+    "detail": "Median without zero = 4"
+  },
+  {
+    "id": "T03-DELETE",
+    "status": "PASS",
+    "milliseconds": 3.8489,
+    "detail": "Null row deleted, not counted as validation error"
+  },
+  {
+    "id": "T03-INT32",
+    "status": "PASS",
+    "milliseconds": 2.836,
+    "detail": "Int32 mean keeps all rows"
+  },
+  {
+    "id": "T04",
+    "status": "PASS",
+    "milliseconds": 17.9508,
+    "detail": "35/100 invalid including 10 malformed rows: accepted; 65 output rows; error log exists"
+  },
+  {
+    "id": "T05",
+    "status": "PASS",
+    "milliseconds": 10.1423,
+    "detail": "36/100 rejected, partial file removed, previous result unchanged"
+  },
+  {
+    "id": "EMPTY",
+    "status": "PASS",
+    "milliseconds": 12.5591,
+    "detail": "Header-only data and duplicate headers rejected"
+  },
+  {
+    "id": "T06",
+    "status": "PASS",
+    "milliseconds": 10.417,
+    "detail": "5 folds, 20 rows each; binary values imply A=12/B=8, mean 1.4, variance 0.24"
+  },
+  {
+    "id": "T06-NEG",
+    "status": "PASS",
+    "milliseconds": 2.6456,
+    "detail": "Insufficient class count rejected"
+  },
+  {
+    "id": "T07-QUEUE",
+    "status": "PASS",
+    "milliseconds": 370.7607,
+    "detail": "File write to callback 363 ms (includes OS notification; single event scenario)"
+  },
+  {
+    "id": "T08",
+    "status": "PASS",
+    "milliseconds": 7.3233,
+    "detail": "Changed required schema rejected before output"
+  },
+  {
+    "id": "CANCEL",
+    "status": "PASS",
+    "milliseconds": 5.3234,
+    "detail": "Pre-cancelled processing produces no result"
+  },
+  {
+    "id": "T10-CSV",
+    "status": "PASS",
+    "milliseconds": 36.5296,
+    "detail": "Exported CSV equals successful result byte-for-byte"
+  },
+  {
+    "id": "UI01",
+    "status": "PASS",
+    "milliseconds": 244.2576,
+    "detail": "Real WPF window shown; source inspected; pipeline bound to 12 histogram bars; rendered screenshot saved"
+  },
+  {
+    "id": "SEARCH",
+    "status": "PASS",
+    "milliseconds": 16.0526,
+    "detail": "Search by mixed-case column, operation, no-result and reset checked in WPF collection view"
+  },
+  {
+    "id": "T11",
+    "status": "PASS",
+    "milliseconds": 2.2377,
+    "detail": "Before processing export disabled and no CSV created"
+  },
+  {
+    "id": "UI-EDITOR",
+    "status": "PASS",
+    "milliseconds": 1.3379,
+    "detail": "Editor ICommand exposes required-field validation message"
+  },
+  {
+    "id": "T07-LOCK",
+    "status": "PASS",
+    "milliseconds": 2111.6874,
+    "detail": "Locked file shows waiting status; unlocked after 500 ms; retry succeeds after 2101 ms"
+  },
+  {
+    "id": "T08-UI",
+    "status": "PASS",
+    "milliseconds": 60.0523,
+    "detail": "Schema failure preserves successful summary and export state"
+  },
+  {
+    "id": "SOURCE",
+    "status": "PASS",
+    "milliseconds": 30.9503,
+    "detail": "CSV export over source rejected; source unchanged"
+  },
+  {
+    "id": "N04",
+    "status": "PASS",
+    "milliseconds": 249.0331,
+    "detail": "100 MiB CSV structure to bound VM: 90 ms (not human input-to-paint measurement)"
+  },
+  {
+    "id": "N01",
+    "status": "PASS",
+    "milliseconds": 1426.8364,
+    "detail": "100000 rows through pipeline and WPF layout: 1227 ms; monitor end-to-end not measured"
+  },
+  {
+    "id": "TEMP-CLOSE",
+    "status": "PASS",
+    "milliseconds": 20.1901,
+    "detail": "Current working result removed on close"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-16T20:06:14.026713",
+  "archives": [
+    {
+      "archive": "DataSanitizer_v1.0.0.zip",
+      "status": "PASS",
+      "payload_entries_before_receipt": 514,
+      "payload_bytes_before_receipt": 73313261,
+      "crc": "PASS",
+      "forbidden_entries": [],
+      "credential_scan": "No private keys or high-confidence credential assignments in selected text files"
+    },
+    {
+      "archive": "DataSanitizer_source_v1.0.0.zip",
+      "status": "PASS",
+      "payload_entries_before_receipt": 88,
+      "payload_bytes_before_receipt": 1058180,
+      "crc": "PASS",
+      "forbidden_entries": [],
+      "credential_scan": "No private keys or high-confidence credential assignments in selected text files"
+    }
+  ],
+  "self_contained_frameworks": [
+    {
+      "name": "Microsoft.NETCore.App",
+      "version": "8.0.34"
+    },
+    {
+      "name": "Microsoft.WindowsDesktop.App",
+      "version": "8.0.34"
+    }
+  ],
+  "runtime_pdb": "Excluded from ZIP; no build caches or user databases included",
+  "scope": "Static archive validation; no clean-machine runtime test"
+}

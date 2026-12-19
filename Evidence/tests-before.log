@@ -1,0 +1,140 @@
+FAIL DB01: System.InvalidOperationException: There is no entity type mapped to the table 'CleaningRules' which is used in a data operation. Either add the corresponding entity type to the model, or specify the column types in the data operation.
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.GetPropertyMappings(String[] names, String tableName, String schema, IModel model)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.GenerateModificationCommands(InsertDataOperation operation, IModel model)+MoveNext()
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.Generate(InsertDataOperation operation, IModel model, MigrationCommandListBuilder builder, Boolean terminate)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.<>c.<.cctor>b__82_28(MigrationsSqlGenerator g, MigrationOperation o, IModel m, MigrationCommandListBuilder b)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.Generate(MigrationOperation operation, IModel model, MigrationCommandListBuilder builder)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.Generate(IReadOnlyList`1 operations, IModel model, MigrationsSqlGenerationOptions options)
+   at Microsoft.EntityFrameworkCore.Migrations.SqliteMigrationsSqlGenerator.Generate(IReadOnlyList`1 operations, IModel model, MigrationsSqlGenerationOptions options)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.GenerateUpSql(Migration migration, MigrationsSqlGenerationOptions options)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.<>c__DisplayClass16_2.<GetMigrationCommandLists>b__2()
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at DataSanitizer.Services.RuleService.InitializeAsync() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 12
+   at DataSanitizer.Services.RuleService.InitializeAsync() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 12
+   at Program.<>c__DisplayClass13_0.<<Run>b__1>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 70
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+FAIL DB02: Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: CleaningRules'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at DataSanitizer.Services.RuleService.SaveAsync(CleaningRule rule) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 28
+   at DataSanitizer.Services.RuleService.SaveAsync(CleaningRule rule) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 44
+   at Program.<>c__DisplayClass13_0.<<Run>b__2>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 72
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+FAIL DB03: System.Exception: Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: CleaningRules'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at DataSanitizer.Services.RuleService.SaveAsync(CleaningRule rule) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 28
+   at DataSanitizer.Services.RuleService.SaveAsync(CleaningRule rule) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 44
+   at Program.Reject(Func`1 action, String contains) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 29
+   at Program.Check(Boolean ok, String message) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 26
+   at Program.Reject(Func`1 action, String contains) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 29
+   at Program.<>c__DisplayClass13_0.<<Run>b__3>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 73
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+FAIL DB04: Microsoft.Data.Sqlite.SqliteException (0x80004005): SQLite Error 1: 'no such table: CleaningRules'.
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteCommand.PrepareAndEnumerateStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteCommand.GetStatements()+MoveNext()
+   at Microsoft.Data.Sqlite.SqliteDataReader.NextResult()
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.Data.Sqlite.SqliteCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at DataSanitizer.Services.RuleService.DeleteAsync(Guid id) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 50
+   at DataSanitizer.Services.RuleService.DeleteAsync(Guid id) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 53
+   at Program.<>c__DisplayClass13_0.<<Run>b__4>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 74
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+PASS VAL01: 7 invalid rules rejected before writing
+PASS DB05: Read-only DB rejects save with editor message; initialization failure handled
+PASS DB06: PRAGMA integrity_check=ok; database in isolated writable data directory
+FAIL PATH01: System.InvalidOperationException: There is no entity type mapped to the table 'CleaningRules' which is used in a data operation. Either add the corresponding entity type to the model, or specify the column types in the data operation.
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.GetPropertyMappings(String[] names, String tableName, String schema, IModel model)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.GenerateModificationCommands(InsertDataOperation operation, IModel model)+MoveNext()
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.Generate(InsertDataOperation operation, IModel model, MigrationCommandListBuilder builder, Boolean terminate)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.<>c.<.cctor>b__82_28(MigrationsSqlGenerator g, MigrationOperation o, IModel m, MigrationCommandListBuilder b)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.Generate(MigrationOperation operation, IModel model, MigrationCommandListBuilder builder)
+   at Microsoft.EntityFrameworkCore.Migrations.MigrationsSqlGenerator.Generate(IReadOnlyList`1 operations, IModel model, MigrationsSqlGenerationOptions options)
+   at Microsoft.EntityFrameworkCore.Migrations.SqliteMigrationsSqlGenerator.Generate(IReadOnlyList`1 operations, IModel model, MigrationsSqlGenerationOptions options)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.GenerateUpSql(Migration migration, MigrationsSqlGenerationOptions options)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.<>c__DisplayClass16_2.<GetMigrationCommandLists>b__2()
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at DataSanitizer.Services.RuleService.InitializeAsync() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 12
+   at DataSanitizer.Services.RuleService.InitializeAsync() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\DataSanitizer\Services\RuleService.cs:line 12
+   at Program.<>c__DisplayClass13_0.<<Run>b__8>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 100
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+PASS T01-CSV: CSV headers, 4 rows, Int32 type
+PASS T01-XLSX: XLSX first sheet: 2 columns, 2 rows
+PASS T01-SIZE: Exactly 524288000 bytes accepted by size validator; not full-file import
+PASS T02: JSON, 501 MiB and nonexistent file rejected
+PASS T03-MEAN: 0 replaced by 5,333333333333333; all 4 rows retained
+PASS T03-MEDIAN: Median without zero = 4
+PASS T03-DELETE: Null row deleted, not counted as validation error
+FAIL T03-INT32: System.Exception: Fractional mean of Int32 invalidates replacement: rows=3, invalid=1
+   at Program.Check(Boolean ok, String message) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 26
+   at Program.<>c__DisplayClass13_0.<<Run>b__16>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 112
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+PASS T04: 35/100 invalid including 10 malformed rows: accepted; 65 output rows; error log exists
+PASS T05: 36/100 rejected, partial file removed, previous result unchanged
+PASS EMPTY: Header-only data and duplicate headers rejected
+PASS T06: 5 folds, 20 rows each; binary values imply A=12/B=8, mean 1.4, variance 0.24
+PASS T06-NEG: Insufficient class count rejected
+PASS T07-QUEUE: File write to callback 360 ms (includes OS notification; single event scenario)
+PASS T08: Changed required schema rejected before output
+PASS CANCEL: Pre-cancelled processing produces no result
+PASS T10-CSV: Exported CSV equals successful result byte-for-byte
+FAIL UI01: System.Exception: window/seed
+   at Program.Check(Boolean ok, String message) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 26
+   at Program.<>c__DisplayClass13_0.<<Run>b__26>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 134
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+FAIL SEARCH: System.Exception: column search
+   at Program.Check(Boolean ok, String message) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 26
+   at Program.<>c__DisplayClass13_0.<Run>b__27() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 135
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+PASS T11: Before processing export disabled and no CSV created
+PASS UI-EDITOR: Editor ICommand exposes required-field validation message
+PASS T07-LOCK: Locked file shows waiting status; unlocked after 500 ms; retry succeeds after 2030 ms
+PASS T08-UI: Schema failure preserves successful summary and export state
+PASS SOURCE: CSV export over source rejected; source unchanged
+PASS N04: 100 MiB CSV structure to bound VM: 17 ms (not human input-to-paint measurement)
+FAIL N01: System.Exception: chart 172 ms
+   at Program.Check(Boolean ok, String message) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 26
+   at Program.<>c__DisplayClass13_0.<<Run>b__34>d.MoveNext() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 149
+--- End of stack trace from previous location ---
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39
+FAIL TEMP-CLOSE: System.Exception: Last working result remains after window close
+   at Program.Check(Boolean ok, String message) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 26
+   at Program.<>c__DisplayClass13_0.<Run>b__35() in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 150
+   at Program.Test(String id, Func`1 action) in D:\PRAKTIKI\С#\С#\петка\LR7_DataSanitizer\LR7_DataSanitizer\tests\Acceptance\Program.cs:line 39

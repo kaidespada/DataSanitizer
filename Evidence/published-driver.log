@@ -1,0 +1,5 @@
+PUB01 PASS: actual self-contained EXE launched, PID=20612, title=DataSanitizer · лабораторная работа 7
+PUB02 PASS: UI Automation entered source, invoked inspection and pipeline; export enabled
+PUB05 PASS: actual EXE search by column and clear filter (1/3 then 3/3)
+PUB03 PASS: selected chart tab in actual published process; screenshot saved
+PUB04 NOT RUN: PNG save-dialog automation blocked: Исключение при вызове "SetFocus" с "0" аргументами: "Конечному элементу не удается получить фокус."
